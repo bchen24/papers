@@ -8,7 +8,11 @@ window.MathJax = {
   options: {
     ignoreHtmlClass: ".*|",
     processHtmlClass: "arithmatex"
-  }
+  },
+  // https://docs.mathjax.org/en/latest/options/output/
+  output: {
+    displayOverflow: 'scroll',
+  },
 };
 
 document$.subscribe(() => { 
