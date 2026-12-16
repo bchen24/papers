@@ -17,10 +17,14 @@ site_name = "Documentation"
 
 extra_css = [
   "stylesheets/extra.css",
+  "https://unpkg.com/katex@0/dist/katex.min.css",
 ]
+
 extra_javascript = [
-  "javascripts/mathjax.js",
-  "https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js",
+  "javascripts/katex.js",
+  "https://unpkg.com/katex@0/dist/katex.min.js",
+  "https://unpkg.com/katex@0/dist/contrib/auto-render.min.js",
+
   { path = "javascripts/hypothesis.js", async = true }
 ]
 
