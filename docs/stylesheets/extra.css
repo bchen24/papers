@@ -8,6 +8,12 @@
   -webkit-backdrop-filter: none;
 }
 
+.md-top.md-icon {
+  background-color: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
 /* 1. 核心：在正文容器层截断溢出，阻止安卓浏览器缩小整个视口
    （必须用 clip 而不是 hidden，否则会破坏顶栏 position: sticky） */
 .md-content {
